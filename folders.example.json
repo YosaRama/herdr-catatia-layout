@@ -1,0 +1,22 @@
+{
+  "list": [
+    {
+      "id": "catatia",
+      "name": "CATATIA",
+      "icon": "\ud83c\udfe2",
+      "color": "#6f69f7",
+      "path": "~/Documents/PROJECT/CATATIA",
+      "match": "~/Documents/PROJECT/CATATIA"
+    },
+    {
+      "id": "prayer365",
+      "name": "Prayer365",
+      "icon": "\ud83d\ude4f",
+      "color": "#fbb734",
+      "path": "~/Documents/PROJECT/CATATIA/prayer365",
+      "match": "~/Documents/PROJECT/CATATIA/prayer365",
+      "parent": "catatia"
+    }
+  ],
+  "hidden": []
+}
